@@ -40,6 +40,7 @@
 | Projeto | O que é |
 |---|---|
 | [**VanRoute**](https://github.com/cauekkz/projeto-integrador) | Transporte escolar: rotas, contratos e a van ao vivo no mapa. Angular + Spring Boot + PostgreSQL |
+| [**Saldo Certo**](https://saldo-certo-s84o.netlify.app) | Finanças para pessoas e MEIs: contas, orçamento, dívidas, limite do MEI e detector de golpes ([detalhes](https://henrique-pereira.vercel.app/projetos/saldo-certo)). Angular + Tailwind CSS + Supabase |
 | [**fittrack**](https://github.com/henriqueps-dev/fittrack) | App de academia: treinos, cargas por série e evolução. Angular PWA + Spring Boot + PostgreSQL |
 | [**Agenda TEC**](https://github.com/henriqueps-dev/Agenda-tec) | Agendamento de reuniões entre responsáveis de alunos e orientadores das Etecs ([acessar](https://projeto-agenda-tec.vercel.app)). HTML + CSS + JavaScript + Supabase |
 | [**Gravoris**](https://github.com/henriqueps-dev/Gravoris) | Template de projeto em Java |
